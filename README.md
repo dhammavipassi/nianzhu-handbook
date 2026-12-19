@@ -40,7 +40,7 @@
 
 ## 给 AI 与 Agent 读者
 
-- **DeepWiki 阅读层**：<https://deepwiki.com/dhammavipassi/knz-handbook-pilot>（由本仓库生成的派生阅读层；内容以本仓库原文为准）
+- **DeepWiki 阅读层**：<https://deepwiki.com/dhammavipassi/nianzhu-handbook>（由本仓库生成的派生阅读层；内容以本仓库原文为准）
 - **MCP**：`https://mcp.deepwiki.com/mcp`（公开仓库免费、无需鉴权；工具：`read_wiki_structure`、`read_wiki_contents`、`ask_wiki_question`）
 - **llms.txt**：[llms.txt](llms.txt)（分章索引）；[llms-full.txt](llms-full.txt)（手册全文合并）
 - **原始 Markdown**：直接读取 `book/` 下各文件
@@ -48,7 +48,7 @@
 ## 版本与勘误
 
 - 版本：第一版 V1.0（2026-12）；本仓库内容指纹 `sha16 91ce0cbadece9986`。
-- 勘误：请在 [Issues](https://github.com/dhammavipassi/knz-handbook-pilot/issues) 提交，写明分册/节次或应答编号、原文、建议与出处。
+- 勘误：请在 [Issues](https://github.com/dhammavipassi/nianzhu-handbook/issues) 提交，写明分册/节次或应答编号、原文、建议与出处。
 - 手册正文提到企业微信工作台、意见箱、智能助理等平台内部工具，属于原文表述。
 
 ## 许可与引用
