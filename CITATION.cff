@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "引用本手册时，请使用以下信息。"
+title: "快乐念住实用手册（第一版 V1.0）"
+type: book
+authors:
+  - name: "快乐念住平台编委会"
+version: "1.0.0"
+date-released: "2026-12-18"
+repository-code: "https://github.com/dhammavipassi/knz-handbook-pilot"
+url: "https://github.com/dhammavipassi/knz-handbook-pilot"
+keywords:
+  - 佛法
+  - 共修
+  - 快乐念住
+  - 念住
+  - 手册

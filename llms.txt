@@ -1,0 +1,21 @@
+# 快乐念住实用手册
+
+> 快乐念住平台面向全体同修与护持班级的同修编写的常备手册（第一版 V1.0，2026-12）。手册按「先立愿 → 再入班 → 共同护持」编排；全平台一切课程、共修与禅修营一律公益免费。
+
+## 正文
+
+- [本手册使用指南](https://raw.githubusercontent.com/dhammavipassi/knz-handbook-pilot/main/book/01-guide.md): 全册总览、按身份阅读指引、查检与跳转
+- [总则](https://raw.githubusercontent.com/dhammavipassi/knz-handbook-pilot/main/book/02-general-principles.md): 两个中心、四层怎样配合、线路与转交
+- [分册一 修习力养成的愿景设立](https://raw.githubusercontent.com/dhammavipassi/knz-handbook-pilot/main/book/03-vol1-vision.md): 分册一：愿景设立（六步立愿、四步自检）
+- [分册二 预备组（福田组）手册](https://raw.githubusercontent.com/dhammavipassi/knz-handbook-pilot/main/book/04-vol2-preparatory-group.md): 分册二：预备组（福田组）手册
+- [分册三 修习力养成小组（班级）手册](https://raw.githubusercontent.com/dhammavipassi/knz-handbook-pilot/main/book/05-vol3-practice-group.md): 分册三：修习力养成小组（班级）手册
+- [分册四 辅导员手册](https://raw.githubusercontent.com/dhammavipassi/knz-handbook-pilot/main/book/06-vol4-mentors.md): 分册四：辅导员手册
+- [分册五 平台觉支委手册](https://raw.githubusercontent.com/dhammavipassi/knz-handbook-pilot/main/book/07-vol5-platform-committee.md): 分册五：平台觉支委手册
+- [分册六 僧团应对手册](https://raw.githubusercontent.com/dhammavipassi/knz-handbook-pilot/main/book/08-vol6-monastic.md): 分册六：僧团应对手册
+- [附录一 设立愿景的经典依据](https://raw.githubusercontent.com/dhammavipassi/knz-handbook-pilot/main/book/09-appendix1-canon.md): 附录一：设立愿景的经典依据
+- [附录二 情景应答速查（86 条）](https://raw.githubusercontent.com/dhammavipassi/knz-handbook-pilot/main/book/10-appendix2-qa.md): 附录二：情景应答速查（86 条）
+
+## 可选
+
+- [llms-full.txt](https://raw.githubusercontent.com/dhammavipassi/knz-handbook-pilot/main/llms-full.txt): 手册全文合并（供长上下文模型一次读入）
+- [README.md](https://raw.githubusercontent.com/dhammavipassi/knz-handbook-pilot/main/README.md)
